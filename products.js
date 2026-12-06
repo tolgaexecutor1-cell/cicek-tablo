@@ -9,38 +9,11 @@ window.CICEK_PRODUCTS = [
     "price70": 1100
   },
   {
-    "id": 2,
-    "name": "Gün Batımında Atlar",
-    "category": "Genel",
-    "image": "images/koleksiyon-01.jpg",
-    "alt": "Gün Batımında Atlar kanvas tablo",
-    "price50": 750,
-    "price70": 1100
-  },
-  {
     "id": 3,
     "name": "Tarihi Harita",
     "category": "Genel",
     "image": "images/koleksiyon-44.jpg",
     "alt": "Tarihi Harita kanvas tablo",
-    "price50": 750,
-    "price70": 1100
-  },
-  {
-    "id": 4,
-    "name": "Beyaz Atın Zarafeti",
-    "category": "Genel",
-    "image": "images/koleksiyon-02.jpg",
-    "alt": "Beyaz Atın Zarafeti kanvas tablo",
-    "price50": 750,
-    "price70": 1100
-  },
-  {
-    "id": 5,
-    "name": "Altın Çiçek Vazoları",
-    "category": "Genel",
-    "image": "images/koleksiyon-03.jpg",
-    "alt": "Altın Çiçek Vazoları kanvas tablo",
     "price50": 750,
     "price70": 1100
   },

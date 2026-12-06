@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Çiçek Tablo — yaşam alanınıza özel kanvas tablolar. WhatsApp üzerinden kolay sipariş.">
+<title>Çiçek Tablo | Duvarınıza sanat, evinize bir his.</title>
+<style>
+:root{--cream:#f7f1ed;--paper:#fffdfb;--ink:#332a27;--muted:#887873;--rose:#87515a;--rose2:#a66e76;--line:#eaded8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.topline{background:var(--rose);color:#fff;text-align:center;padding:10px 16px;font-size:12px;letter-spacing:.08em}
+header{height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}
+.brand{font-family:Georgia,serif;font-size:28px;color:var(--rose);letter-spacing:-.04em}.brand small{display:block;font:9px Arial;letter-spacing:.24em;text-transform:uppercase;margin-top:4px;color:var(--muted)}
+nav{display:flex;gap:28px;font-size:13px;color:#665854}nav a:hover{color:var(--rose)}
+.hero{background:linear-gradient(90deg,rgba(247,241,237,.97),rgba(247,241,237,.76)),url('images/cicek-portre.png') center/cover;min-height:530px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;padding:60px 9%;gap:30px}
+.kicker{font-size:10px;letter-spacing:.22em;color:var(--rose);text-transform:uppercase;margin-bottom:22px}
+h1{font:clamp(42px,5.3vw,68px)/1.08 Georgia,serif;font-weight:400;margin:0 0 22px;max-width:570px}h1 em{color:var(--rose);font-weight:400}
+.hero p{color:var(--muted);line-height:1.9;max-width:430px;font-size:14px}
+.cta{display:inline-block;background:var(--rose);color:white;padding:16px 25px;margin-top:18px;font-size:12px;letter-spacing:.04em;border-radius:2px}.cta:hover{background:#6f4149}
+.hero-note{font-size:11px;color:var(--muted);margin-top:17px}
+.hero-art{justify-self:center;width:min(100%,390px);padding:14px;background:#fff;box-shadow:0 18px 50px #5c3e3e20;transform:rotate(1deg)}.hero-art img{display:block;width:100%;height:390px;object-fit:cover}
+section{padding:78px 7%}.section-head{text-align:center;margin-bottom:38px}.section-head .kicker{margin-bottom:13px}.section-head h2{font:42px Georgia,serif;font-weight:400;margin:0 0 12px}.section-head p{color:var(--muted);font-size:13px}
+.products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;max-width:1200px;margin:auto}
+.card{background:#fff;border:1px solid var(--line);padding:12px 12px 20px;transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px #543c3c12}
+.card img{width:100%;height:310px;object-fit:cover;background:var(--cream)}.card h3{font:22px Georgia,serif;font-weight:400;margin:18px 5px 8px}.details{display:flex;justify-content:space-between;margin:0 5px 15px;color:var(--muted);font-size:12px}.price{font-weight:bold;color:var(--ink);font-size:16px;margin:0 5px 15px}
+.order{display:flex;gap:8px;margin:0 5px}.order select{min-width:0;flex:1;border:1px solid var(--line);background:white;padding:11px;color:var(--ink)}.order button{border:0;background:var(--rose);color:#fff;padding:11px 14px;cursor:pointer;font-size:12px}.order button:hover{background:#6f4149}
+.band{background:var(--cream);text-align:center}.band h2{font:38px Georgia,serif;font-weight:400;margin:0 0 15px}.band p{color:var(--muted);font-size:14px;line-height:1.8}
+.sizes{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:28px}.sizebox{background:white;border:1px solid var(--line);padding:18px 28px;min-width:190px}.sizebox strong{display:block;font:24px Georgia,serif;margin-bottom:7px}.sizebox span{font-size:13px;color:var(--muted)}
+footer{background:#342b29;color:#f8efeb;padding:45px 8%;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}footer .brand{color:#f2dfe0}footer p{font-size:12px;color:#d2c2bd;line-height:1.8;max-width:360px}.footlinks{display:flex;gap:20px;align-items:center;font-size:12px}
+@media(max-width:800px){header{padding:0 5%;height:auto;min-height:72px;flex-wrap:wrap;gap:10px;padding-top:12px;padding-bottom:12px}nav{gap:14px;flex-wrap:wrap;font-size:12px}.hero{grid-template-columns:1fr;padding:55px 7%;text-align:center}.hero p{margin:auto}.hero-art{width:min(82%,340px);margin-top:15px}.hero-art img{height:300px}.products{grid-template-columns:1fr;max-width:460px}.card img{height:340px}section{padding:58px 6%}.section-head h2{font-size:35px}footer{display:block}.footlinks{margin-top:20px}}
+</style>
+</head>
+<body>
+<div class="topline">EVİNİZE İYİ GELEN BİR DOKUNUŞ · 50 × 70 CM'DEN BAŞLAYAN KANVAS TABLOLAR</div>
+<header>
+  <a class="brand" href="#">çiçek tablo<small>DUVARINIZA BİR HİKÂYE</small></a>
+  <nav><a href="#anasayfa">Ana sayfa</a><a href="#urunler">Ürünler</a><a href="#olculer">Ölçüler ve fiyatlar</a><a href="#iletisim">İletişim</a></nav>
+</header>
+<main>
+<section class="hero" id="anasayfa">
+ <div><div class="kicker">Sanatla güzelleşen yaşam alanları</div>
+ <h1>Duvarınıza sanat,<br>evinize <em>bir his.</em></h1>
+ <p>Bazen bir çiçek, bazen güzel bir anı… Yaşam alanınıza karakter katacak kanvas tabloları keşfedin. Beğendiğiniz tabloyu WhatsApp üzerinden kolayca sipariş edin.</p>
+ <a class="cta" href="#urunler">TABLOLARI KEŞFEDİN ↗</a>
+ <div class="hero-note">50 × 70 cm · 750 TL'den başlayan fiyatlarla</div></div>
+ <div class="hero-art"><img src="images/cicek-portre.png" alt="Çiçek temalı kanvas tablo"></div>
+</section>
+<section id="urunler">
+ <div class="section-head"><div class="kicker">Kanvas koleksiyonu</div><h2>Sevdiğiniz detaylara yer açın.</h2><p>Ürünleri seçin, ölçüyü belirleyin ve WhatsApp'tan sipariş verin.</p></div>
+ <div class="products">
+  <article class="card"><img src="images/cicek-portre.png" alt="Çiçek portre kanvas tablo"><h3>Çiçeklerin Zarafeti</h3><div class="details"><span>Kanvas tablo</span><span>Ürün 01</span></div><div class="price" data-price>750 TL</div><div class="order"><select aria-label="Ölçü seçin" onchange="updatePrice(this)"><option value="50 x 70 cm" data-price="750">50 × 70 cm</option><option value="70 x 110 cm" data-price="1100">70 × 110 cm</option></select><button onclick="order(this)">WhatsApp'tan sipariş</button></div></article>
+  <article class="card"><img src="images/aile-tablosu.png" alt="Aile fotoğrafından kanvas tablo"><h3>En Güzel Anılar</h3><div class="details"><span>Kişiye özel tasarım</span><span>Ürün 02</span></div><div class="price" data-price>750 TL</div><div class="order"><select aria-label="Ölçü seçin" onchange="updatePrice(this)"><option value="50 x 70 cm" data-price="750">50 × 70 cm</option><option value="70 x 110 cm" data-price="1100">70 × 110 cm</option></select><button onclick="order(this)">WhatsApp'tan sipariş</button></div></article>
+  <article class="card"><img src="images/cocuk-kaplan.png" alt="Çocuk ve beyaz kaplan kanvas tablo"><h3>Minik Dostum</h3><div class="details"><span>Özel anlardan tablo</span><span>Ürün 03</span></div><div class="price" data-price>750 TL</div><div class="order"><select aria-label="Ölçü seçin" onchange="updatePrice(this)"><option value="50 x 70 cm" data-price="750">50 × 70 cm</option><option value="70 x 110 cm" data-price="1100">70 × 110 cm</option></select><button onclick="order(this)">WhatsApp'tan sipariş</button></div></article>
+ </div>
+</section>
+<section class="band" id="olculer"><div class="kicker">Size uygun ölçüyü seçin</div><h2>Her duvara, güzel bir hikâye.</h2><p>İhtiyacınıza uygun ölçüyü seçin. Sipariş detaylarını WhatsApp üzerinden birlikte netleştirelim.</p>
+ <div class="sizes"><div class="sizebox"><strong>750 TL</strong><span>50 × 70 cm</span></div><div class="sizebox"><strong>1.100 TL</strong><span>70 × 110 cm</span></div></div>
+</section>
+</main>
+<footer id="iletisim"><div><a class="brand" href="#">çiçek tablo<small>DUVARINIZA BİR HİKÂYE</small></a><p>Bir tablo, binbir his. Yaşam alanınıza kendi hikâyenizi katın. Sipariş ve sorularınız için bize WhatsApp'tan ulaşın.</p></div><div class="footlinks"><a href="#urunler">Ürünler</a><a href="#olculer">Fiyatlar</a><a href="https://wa.me/905422835654" target="_blank" rel="noopener">WhatsApp ile iletişim ↗</a></div></footer>
+<script>
+function updatePrice(sel){const p=sel.options[sel.selectedIndex].dataset.price;sel.closest('.card').querySelector('[data-price]').textContent=Number(p).toLocaleString('tr-TR')+' TL'}
+function order(btn){const card=btn.closest('.card');const name=card.querySelector('h3').textContent;const sel=card.querySelector('select');const size=sel.value;const price=sel.options[sel.selectedIndex].dataset.price;const msg=`Merhaba, Çiçek Tablo'dan "${name}" ürününü sipariş vermek istiyorum. Ölçü: ${size}. Fiyat: ${Number(price).toLocaleString('tr-TR')} TL. Bilgi alabilir miyim?`;window.open('https://wa.me/905422835654?text='+encodeURIComponent(msg),'_blank')}
+</script>
+</body></html>

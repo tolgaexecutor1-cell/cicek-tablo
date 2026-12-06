@@ -68,15 +68,15 @@ function renderProducts(){
   const h=document.createElement('h3');h.textContent=p.name;
   const details=document.createElement('div');details.className='details';details.innerHTML='<span>Kanvas tablo</span><span>Ürün '+(i+1)+'</span>';
   const price=document.createElement('div');price.className='price';price.dataset.price='';price.textContent=Number(p.price50||750).toLocaleString('tr-TR')+' TL';
-  const order=document.createElement('div');order.className='order';
+  const orderBox=document.createElement('div');orderBox.className='order';
   const sel=document.createElement('select');sel.setAttribute('aria-label','Ölçü seçin');
   [["50 x 70 cm",p.price50||750],["70 x 110 cm",p.price70||1100]].forEach(([label,val])=>{const op=document.createElement('option');op.value=label;op.dataset.price=val;op.textContent=label;sel.appendChild(op)});
   sel.addEventListener('change',()=>updatePrice(sel));
-  const btn=document.createElement('button');btn.textContent="WhatsApp'tan sipariş";btn.addEventListener('click',()=>order(btn));
-  order.append(sel,btn);card.append(img,h,details,price,order);grid.append(card);
+  const btn=document.createElement('button');btn.textContent="WhatsApp'tan sipariş";btn.addEventListener('click',()=>sendWhatsAppOrder(btn));
+  orderBox.append(sel,btn);card.append(img,h,details,price,orderBox);grid.append(card);
  });
 }
 function updatePrice(sel){const p=sel.options[sel.selectedIndex].dataset.price;sel.closest('.card').querySelector('[data-price]').textContent=Number(p).toLocaleString('tr-TR')+' TL'}
-function order(btn){const card=btn.closest('.card');const name=card.querySelector('h3').textContent;const sel=card.querySelector('select');const size=sel.value;const price=sel.options[sel.selectedIndex].dataset.price;const msg=`Merhaba, Çiçek Tablo'dan "${name}" ürününü sipariş vermek istiyorum. Ölçü: ${size}. Fiyat: ${Number(price).toLocaleString('tr-TR')} TL. Bilgi alabilir miyim?`;window.open('https://wa.me/905422835654?text='+encodeURIComponent(msg),'_blank')}
+function sendWhatsAppOrder(btn){const card=btn.closest('.card');const name=card.querySelector('h3').textContent;const sel=card.querySelector('select');const size=sel.value;const price=sel.options[sel.selectedIndex].dataset.price;const msg=`Merhaba, Çiçek Tablo'dan "${name}" ürününü sipariş vermek istiyorum. Ölçü: ${size}. Fiyat: ${Number(price).toLocaleString('tr-TR')} TL. Bilgi alabilir miyim?`;window.open('https://wa.me/905422835654?text='+encodeURIComponent(msg),'_blank')}
 renderProducts();
 </script></body></html>

@@ -55,7 +55,7 @@ footer{background:#342b29;color:#f8efeb;padding:45px 8%;display:flex;justify-con
 <div class="sizes"><div class="sizebox"><strong>750 TL</strong><span>50 × 70 cm</span></div><div class="sizebox"><strong>1.100 TL</strong><span>70 × 110 cm</span></div></div>
 </section>
 </main>
-<footer id="iletisim"><div><a class="brand" href="#">çiçek tablo<small>DUVARINIZA BİR HİKÂYE</small></a><p>Bir tablo, binbir his. Yaşam alanınıza kendi hikâyenizi katın. Sipariş ve sorularınız için bize WhatsApp'tan ulaşın.</p></div><div class="footlinks"><a href="#urunler">Ürünler</a><a href="#olculer">Fiyatlar</a><a href="https://wa.me/905422835654" rel="noopener" target="_blank">WhatsApp ile iletişim ↗</a></div></footer>
+<footer id="iletisim"><div><a class="brand" href="#">çiçek tablo<small>DUVARINIZA BİR HİKÂYE</small></a><p>Bir tablo, binbir his. Yaşam alanınıza kendi hikâyenizi katın. Sipariş ve sorularınız için bize WhatsApp'tan ulaşın.</p></div><div class="footlinks"><a href="#urunler">Ürünler</a><a href="#olculer">Fiyatlar</a><a href="https://wa.me/905541709244" rel="noopener" target="_blank">WhatsApp ile iletişim ↗</a></div></footer>
 
 <script src="products.js"></script>
 <script>
@@ -77,6 +77,6 @@ function renderProducts(){
  });
 }
 function updatePrice(sel){const p=sel.options[sel.selectedIndex].dataset.price;sel.closest('.card').querySelector('[data-price]').textContent=Number(p).toLocaleString('tr-TR')+' TL'}
-function sendWhatsAppOrder(btn){const card=btn.closest('.card');const name=card.querySelector('h3').textContent;const sel=card.querySelector('select');const size=sel.value;const price=sel.options[sel.selectedIndex].dataset.price;const msg=`Merhaba, Çiçek Tablo'dan "${name}" ürününü sipariş vermek istiyorum. Ölçü: ${size}. Fiyat: ${Number(price).toLocaleString('tr-TR')} TL. Bilgi alabilir miyim?`;window.open('https://wa.me/905422835654?text='+encodeURIComponent(msg),'_blank')}
+function sendWhatsAppOrder(btn){const card=btn.closest('.card');const name=card.querySelector('h3').textContent;const sel=card.querySelector('select');const size=sel.value;const price=sel.options[sel.selectedIndex].dataset.price;const msg=`Merhaba, Çiçek Tablo'dan "${name}" ürününü sipariş vermek istiyorum. Ölçü: ${size}. Fiyat: ${Number(price).toLocaleString('tr-TR')} TL. Bilgi alabilir miyim?`;window.open('https://wa.me/905541709244?text='+encodeURIComponent(msg),'_blank')}
 renderProducts();
 </script></body></html>
